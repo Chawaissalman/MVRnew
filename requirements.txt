@@ -1,0 +1,5 @@
+streamlit>=1.44.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+CoolProp==6.6.0
+pandas>=2.0.0
